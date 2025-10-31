@@ -1,0 +1,5 @@
+{
+  "name": "Website Work Hours Tracker",
+  "description": "A dashboard to display and summarize total working hours on the agroabl.com website for a specified period. It includes daily breakdowns, a total summary, and a visual chart of work hours per day.",
+  "requestFramePermissions": []
+}
